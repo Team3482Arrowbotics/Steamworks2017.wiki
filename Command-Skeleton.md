@@ -1,4 +1,6 @@
   
+//imports  
+
 package org.usfirst.frc.team3482.robot.commands;
   
 import com.ctre.CANTalon;
@@ -7,7 +9,7 @@ import com.ctre.CANTalon;
   
 import edu.wpi.first.wpilibj.command.Command;
   
-
+//class declaration
   
 public class CommandName extends Command{  
 
