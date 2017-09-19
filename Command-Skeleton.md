@@ -1,7 +1,7 @@
   
 //imports  
 
-{package org.usfirst.frc.team3482.robot.commands;
+package org.usfirst.frc.team3482.robot.commands;
   
 import com.ctre.CANTalon;
   
@@ -39,4 +39,4 @@ public class CommandName extends Command{
 
     }  
 
-}}
+}
