@@ -1,8 +1,14 @@
+  
 package org.usfirst.frc.team3482.robot.commands;
+  
 import com.ctre.CANTalon;
+  
 
+  
 import edu.wpi.first.wpilibj.command.Command;
+  
 
+  
 public class CommandName extends Command{  
 
     //run when command is called  
